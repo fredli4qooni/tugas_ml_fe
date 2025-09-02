@@ -1,0 +1,8 @@
+import { createRoot } from "react-dom/client";
+import App from "./App";
+
+// global style
+import "./styles/app.css";
+
+const root = createRoot(document.getElementById("root")!);
+root.render(<App />);

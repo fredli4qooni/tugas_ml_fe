@@ -1,0 +1,18 @@
+/* spin-slow untuk sweep */
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+.spin-slow {
+  animation: spin-slow 4s linear infinite;
+  transform-origin: center;
+}
+
+/* (opsional) background radar panel */
+.radar-panel {
+  background: radial-gradient(circle at center, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.9));
+}
